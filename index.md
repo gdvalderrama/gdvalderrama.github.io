@@ -12,7 +12,4 @@ hero:
     - theme: brand
       text: Read the Blog
       link: /blog/
-    - theme: alt
-      text: Get a Pokemon
-      link: /pokemon
 ---
