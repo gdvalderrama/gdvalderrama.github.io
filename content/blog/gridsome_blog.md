@@ -1,9 +1,8 @@
 ---
 headerImage: "https://images.unsplash.com/photo-1542435503-956c469947f6?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2574&q=80"
 title: Making a blog
-published: true
 date: 2021-12-07T13:20:00Z
-excerpt: We're making a blog with Gridsome! Looking at how to use local files as a data source.
+description: We're making a blog with Gridsome! Looking at how to use local files as a data source.
 ---
 
 # Intro

@@ -1,0 +1,51 @@
+baseURL = "https://guiomar.xyz/"
+locale = "en"
+title = "Guio Valderrama"
+theme = "PaperMod"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[markup.goldmark.renderer]
+  # figma.md has inline SVG
+  unsafe = true
+
+[menus]
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 10
+
+[params]
+  description = "Personal site of Guiomar Valderrama"
+  author = "Guiomar Valderrama"
+  mainSections = ["blog"]
+  defaultTheme = "auto"
+  DateFormat = "2 January 2006"
+  ShowReadingTime = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+
+  [params.assets]
+    favicon = "/favicon.png"
+
+  [params.homeInfoParams]
+    Title = "Hello there!"
+    Content = """
+Personal site of Guiomar Valderrama.
+
+Just a small site, built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>.
+"""
+    Image = "/welcome.svg"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/gdvalderrama"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/guiomarvalderrama/"
+  [[params.socialIcons]]
+    name = "medium"
+    url = "https://medium.com/@gdvalderrama"
+  [[params.socialIcons]]
+    name = "stackoverflow"
+    url = "https://stackoverflow.com/users/3325322/gdvalderrama"
