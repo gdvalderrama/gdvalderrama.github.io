@@ -1,40 +1,37 @@
-# Personal Site (VitePress)
+# Personal site
 
-Modern personal site and blog built with **Vue 3** and **VitePress**.
+Personal site and blog, built with [Hugo](https://gohugo.io/) and the
+[PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
 
-Can be seen live at [https://guiomar.xyz/](https://guiomar.xyz/)
-
-## Features
-- **Fast Static Generation:** Powered by VitePress.
-- **Blog:** Markdown-based blog posts with automatic data loading.
-- **Modern CI/CD:** Automated deployment via GitHub Actions.
+Live at [guiomar.xyz](https://guiomar.xyz/).
 
 ## Development
 
-### Local Setup
 ```bash
-# Install dependencies
-npm install
+# first time: get the theme
+git submodule update --init
 
-# Run dev server with hot reload
-npm run dev
+# dev server with live reload
+hugo server
+
+# include drafts
+hugo server -D
 ```
 
-### Build & Preview
-```bash
-# Build static site
-npm run build
+## Writing a post
 
-# Preview production build locally
-npm run preview
+Add a Markdown file to `content/blog/` with this frontmatter:
+
+```yaml
+---
+title: My post
+date: 2026-12-12T10:00:00Z
+description: One line summary.
+draft: true   # remove to publish
+---
 ```
 
 ## Deployment
 
-The site is automatically built and deployed to **GitHub Pages** whenever a new **GitHub Release** is published.
-
-## Project Structure
-- `.vitepress/`: VitePress configuration and custom theme.
-- `blog/`: Markdown files for blog posts.
-- `public/`: Static assets (images, favicon).
-- `index.md`: Home page.
+GitHub Actions builds and deploys the site to GitHub Pages on every push to
+`master`. The Hugo version is pinned in `.github/workflows/deploy.yml`.
