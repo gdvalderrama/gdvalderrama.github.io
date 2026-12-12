@@ -7,7 +7,6 @@ Can be seen live at [https://guiomar.xyz/](https://guiomar.xyz/)
 ## Features
 - **Fast Static Generation:** Powered by VitePress.
 - **Blog:** Markdown-based blog posts with automatic data loading.
-- **Interactive Tools:** Pokemon generator built with Vue 3.
 - **Modern CI/CD:** Automated deployment via GitHub Actions.
 
 ## Development
@@ -39,4 +38,3 @@ The site is automatically built and deployed to **GitHub Pages** whenever a new 
 - `blog/`: Markdown files for blog posts.
 - `public/`: Static assets (images, favicon).
 - `index.md`: Home page.
-- `pokemon.md`: Pokemon generator tool.

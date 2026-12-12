@@ -10,8 +10,7 @@ export default defineConfig({
     logo: '/favicon.png',
     siteTitle: false,
     nav: [
-      { text: 'Blog', link: '/blog/' },
-      { text: 'Pokemon', link: '/pokemon' }
+      { text: 'Blog', link: '/blog/' }
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/gdvalderrama' },
