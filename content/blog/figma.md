@@ -10,7 +10,7 @@ description: Me, illustrating
 
 I've been playing with [Figma](https://figma.com) today.
 
-# figure illustrations
+## figure illustrations
 
 These were done from scratch using basic figures.
 
@@ -81,7 +81,7 @@ These were done from scratch using basic figures.
 <ellipse cx="129" cy="314.5" rx="14" ry="15.5" fill="#9B51E0"/>
 </svg>
 
-# social headers
+## social headers
 
 I also used a mash of vectors from [unDraw](/blog/2020/05/un-draw) to create a Twitter and a LinkedIn header.
 
