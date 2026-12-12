@@ -4,7 +4,7 @@ date: 2021-12-07T15:40:00Z
 description: Basic usage of git tags with GitHub, creating, pushing, deleting, and releases.
 ---
 
-# Intro
+## Intro
 
 Git tags are a useful mechanism to differentiate certain commits.
 A tag is tied to one and only one commit, but symbolizes that point in the history of the repository.
@@ -35,7 +35,7 @@ It's always nice to have a structured and organized project, clearly indicating 
 But! The most interesting use I've found for personal or small projects is combining releases with GitHub actions.
 We can choose to trigger a GitHub deploy action only when a new releases is created:
 
-```
+```yaml
 on:
   release:
     types: [published]

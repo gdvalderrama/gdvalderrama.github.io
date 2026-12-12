@@ -4,7 +4,7 @@ date: 2021-12-07T13:20:00Z
 description: We're making a blog with Gridsome! Looking at how to use local files as a data source.
 ---
 
-# Intro
+## Intro
 
 This is really just a test, there are plenty of [good resources on how to create a blog using Gridsome](https://gridsome.org/starters/platform/markdown/).
 
