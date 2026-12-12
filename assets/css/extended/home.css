@@ -1,0 +1,40 @@
+.home-info-body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.home-info-image {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .home-info-body {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .home-info-image {
+    width: 45%;
+  }
+}
+
+/* Tighter gap between the home sentences, more room before the icons */
+.home-info .entry-content p {
+  margin-block: 0;
+}
+
+.home-info .entry-content p + p {
+  margin-block-start: 0.4em;
+}
+
+.home-info .entry-content {
+  margin-block-start: 16px;
+}
+
+.home-info .entry-footer {
+  margin-block-start: 32px;
+}
