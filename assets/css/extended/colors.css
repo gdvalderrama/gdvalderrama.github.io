@@ -1,0 +1,64 @@
+/* Lavender accent, based on the #6C63FF in welcome.svg.
+   --accent is darker than #6C63FF so text keeps a 4.5:1 contrast on white. */
+:root {
+  --accent: #5a52e0;
+  --accent-soft: #f4f3ff;
+  --home-card: #e9e7ff;
+}
+
+:root[data-theme="dark"] {
+  --accent: #a8a3ff;
+  --accent-soft: rgb(46, 44, 70);
+  --home-card: rgb(46, 44, 70);
+}
+
+/* Page background behind the post list */
+.list {
+  background: var(--accent-soft);
+}
+
+[data-theme="dark"] .list {
+  background: var(--theme);
+}
+
+/* Site title, home heading, links */
+.logo a,
+.first-entry .entry-header h1,
+.md-content a:not(.anchor) {
+  color: var(--accent);
+}
+
+/* Post cards */
+.post-entry {
+  transition: transform 0.25s ease, border-color 0.2s;
+}
+
+.post-entry:hover,
+.post-entry:focus-within {
+  border-color: var(--accent);
+}
+
+.post-entry:hover .entry-header h2,
+.post-entry:focus-within .entry-header h2 {
+  color: var(--accent);
+}
+
+/* Nav and icons */
+.menu a:hover,
+.social-icons a:hover,
+#theme-toggle:hover {
+  color: var(--accent);
+}
+
+/* Home card */
+.home-info {
+  background: var(--home-card);
+  padding: var(--gap);
+  border-radius: var(--radius);
+}
+
+@media (min-width: 640px) {
+  .home-info {
+    padding: calc(var(--gap) * 2);
+  }
+}
