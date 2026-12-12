@@ -1,5 +1,4 @@
 ---
-headerImage: "https://images.unsplash.com/photo-1557899563-1940fc95709c?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1171&q=80"
 title: Domain
 date: 2018-07-11T12:10:00Z
 description: Register and setup.

@@ -1,5 +1,4 @@
 ---
-headerImage: "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80"
 title: 8Base
 date: 2020-05-02T20:25:00Z
 description: Data and queries.
