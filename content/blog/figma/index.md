@@ -11,7 +11,7 @@ summary: "I've been playing with Figma today."
 
 I've been playing with [Figma](https://figma.com) today.
 
-## figure illustrations
+## Figure illustrations
 
 These were done from scratch using basic figures.
 
@@ -19,7 +19,7 @@ These were done from scratch using basic figures.
 
 ![A purple one-eyed monster with horns](monster.svg)
 
-## social headers
+## Social headers
 
 I also used a mash of vectors from [unDraw](/blog/undraw/) to create a Twitter and a LinkedIn header.
 
