@@ -24,6 +24,8 @@ disableKinds = ["taxonomy", "term"]
   ShowReadingTime = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
+  # Share image for Open Graph and Twitter cards when a page has none
+  images = ["og-image.png"]
 
   [params.assets]
     favicon = "/favicon.png"
