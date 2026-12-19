@@ -14,7 +14,7 @@ I've been playing with [Figma](https://figma.com) today.
 
 These were done from scratch using basic figures.
 
-<svg width="250" height="250" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" aria-label="A cactus in an orange pot" width="250" height="250" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="500" height="500" fill="#F2C94C"/>
 <path d="M318.91 257.316C278.031 416.261 270.378 403.416 247.835 403.416C225.292 403.416 211.626 416.043 169.909 257.316C145.91 166 169.909 78 247.835 78C318.909 78 342.91 164 318.91 257.316Z" fill="#219653"/>
 <ellipse cx="323" cy="122.5" rx="40" ry="44.5" fill="#219653"/>
@@ -62,7 +62,7 @@ These were done from scratch using basic figures.
 <path d="M236 285L236 291.208M236 291.208L243 289.584M236 291.208L240.326 297M236 291.208L231.674 297M236 291.208L229 289.584" stroke="#333333"/>
 </svg>
 
-<svg width="250" height="250" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" aria-label="A purple one-eyed monster with horns" width="250" height="250" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="500" height="500" fill="#6FCF97"/>
 <path d="M316.106 375.149C320.11 370.001 327.89 370.001 331.894 375.149L367.447 420.861C372.556 427.429 367.875 437 359.554 437H288.446C280.125 437 275.444 427.429 280.553 420.861L316.106 375.149Z" fill="#9B51E0"/>
 <path d="M158.106 375.149C162.11 370.001 169.89 370.001 173.894 375.149L209.447 420.861C214.556 427.429 209.875 437 201.554 437H130.446C122.125 437 117.444 427.429 122.553 420.861L158.106 375.149Z" fill="#9B51E0"/>
@@ -85,7 +85,7 @@ These were done from scratch using basic figures.
 
 I also used a mash of vectors from [unDraw](/blog/undraw/) to create a Twitter and a LinkedIn header.
 
-<svg width="750" height="250" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" aria-label="Twitter header made from unDraw illustrations of people at computers and servers" width="750" height="250" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0)">
 <rect width="750" height="250" fill="#313E6F"/>
 <path d="M257.525 304.806C336.448 304.806 400.428 240.826 400.428 161.903C400.428 82.9799 336.448 19 257.525 19C178.602 19 114.622 82.9799 114.622 161.903C114.622 240.826 178.602 304.806 257.525 304.806Z" fill="#F2F2F2"/>
@@ -179,7 +179,7 @@ I also used a mash of vectors from [unDraw](/blog/undraw/) to create a Twitter a
 
 - - - -
 
-<svg width="792" height="198" viewBox="0 0 1584 396" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" aria-label="LinkedIn header made from unDraw illustrations of people at computers" width="792" height="198" viewBox="0 0 1584 396" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0)">
 <rect width="792" height="198"/>
 <path d="M899 212.074C899 212.074 748.929 205.773 739.014 223.696C729.099 241.619 778.675 271.139 739.014 280.627C699.352 290.116 557.828 303.825 632.308 305.053C706.789 306.282 743.972 308.039 721.662 314.365C699.352 320.69 582.847 326.665 607.635 331.233C632.424 335.802 644.818 341.425 620.03 347.048C595.241 352.67 508.482 356.185 523.355 360.051C538.228 363.916 592.762 366.025 565.495 370.242C538.228 374.459 459.182 384.052 490.029 384" stroke="#535461" stroke-width="3" stroke-miterlimit="10"/>
