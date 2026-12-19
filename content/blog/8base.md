@@ -10,7 +10,7 @@ I ran across [8base](https://www.8base.com/) today.
 
 It's basically a platform where you can design a database and get an automatically generated [GraphQL](https://graphql.org/) API for it.
 
-It's very very cool, and takes care of a lot of things for you (e.g: [login](https://docs.8base.com/docs/8base-console/authentication/)).
+It's very very cool, and takes care of a lot of things for you (e.g: login).
 
 The free account is somewhat limited though, which makes sense.
 
