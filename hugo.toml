@@ -38,6 +38,7 @@ Personal site of Guiomar Valderrama.
 Just a small site, built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>.
 """
     Image = "/welcome.svg"
+    ImageDark = "/welcome-dark.svg"
 
   [[params.socialIcons]]
     name = "github"

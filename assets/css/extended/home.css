@@ -38,3 +38,13 @@
 .home-info .entry-footer {
   margin-block-start: 32px;
 }
+
+/* Light and dark versions of the home image */
+.home-info-image-dark,
+[data-theme="dark"] .home-info-image-light {
+  display: none;
+}
+
+[data-theme="dark"] .home-info-image-dark {
+  display: block;
+}
