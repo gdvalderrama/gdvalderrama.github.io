@@ -26,6 +26,21 @@ jobs:
       - name: Build
         run: hugo --gc --minify
 
+      # Internal links point to https://guiomar.xyz/, so remap them to the
+      # build output. LinkedIn and Medium block automated requests.
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --include-fragments
+            --max-retries 3
+            --index-files index.html
+            --root-dir '${{ github.workspace }}/public'
+            --remap '^https://guiomar\.xyz/(.*)$ file://${{ github.workspace }}/public/$1'
+            --exclude '^https://(www\.)?(linkedin|medium)\.com/'
+            public
+
   markdownlint:
     runs-on: ubuntu-latest
     steps:
