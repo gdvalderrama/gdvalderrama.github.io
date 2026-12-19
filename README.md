@@ -34,4 +34,5 @@ draft: true   # remove to publish
 ## Deployment
 
 GitHub Actions builds and deploys the site to GitHub Pages on every push to
-`master`. The Hugo version is pinned in `.github/workflows/deploy.yml`.
+`master`. The Hugo version for CI is in `.hugo-version`. A weekly workflow
+fails when a newer Hugo release is out, as a reminder to update that file.

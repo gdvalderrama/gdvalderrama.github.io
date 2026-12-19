@@ -9,19 +9,12 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      # Keep in sync with deploy.yml
-      HUGO_VERSION: 0.172.4
     steps:
-      - name: Install Hugo
-        run: |
-          wget -qO "${{ runner.temp }}/hugo.deb" \
-            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.deb"
-          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
-
       - uses: actions/checkout@v7
         with:
           submodules: recursive
+
+      - uses: ./.github/actions/setup-hugo
 
       - name: Build
         run: hugo --gc --minify
