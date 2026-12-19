@@ -1,6 +1,0 @@
-/* Inline SVGs in posts have fixed widths up to 792px.
-   Scale them down on narrow screens so the page does not scroll sideways. */
-.post-content svg {
-  max-width: 100%;
-  height: auto;
-}

@@ -6,7 +6,7 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [markup.goldmark.renderer]
-  # figma.md has inline SVG
+  # homeInfoParams.Content has an HTML link that opens in a new tab
   unsafe = true
 
 [menus]
