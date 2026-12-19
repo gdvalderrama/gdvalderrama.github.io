@@ -6,8 +6,8 @@ runs:
   steps:
     - name: Install Hugo
       shell: bash
-      working-directory: ${{ runner.temp }}
       run: |
+        cd "$RUNNER_TEMP"
         version="$(tr -d '[:space:]' < "$GITHUB_WORKSPACE/.hugo-version")"
         base="https://github.com/gohugoio/hugo/releases/download/v${version}"
         deb="hugo_${version}_linux-amd64.deb"
