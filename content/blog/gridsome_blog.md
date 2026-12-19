@@ -19,3 +19,7 @@ You'll be needing a page to show a list of your blog posts, here we'll query our
 Then a template to show each post individually, here we'll query specific individual posts.
 
 To be able to query your blog posts from a local source, you'll need to use the [source plugin](https://gridsome.org/docs/fetching-data/#markdown). I've setup this blog to use markdown, you can choose a different configuration though.
+
+## Update, December 2026
+
+This site no longer uses Gridsome. It moved to VitePress in March 2026, and to [Hugo](https://gohugo.io/) in December 2026.
