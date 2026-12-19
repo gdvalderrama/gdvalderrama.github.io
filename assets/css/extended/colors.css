@@ -4,12 +4,15 @@
   --accent: #5a52e0;
   --accent-soft: #f4f3ff;
   --home-card: #e9e7ff;
+  /* The theme's --secondary only reaches 4.34:1 on --home-card */
+  --home-card-text: #595959;
 }
 
 :root[data-theme="dark"] {
   --accent: #a8a3ff;
   --accent-soft: rgb(46, 44, 70);
   --home-card: rgb(46, 44, 70);
+  --home-card-text: var(--secondary);
 }
 
 /* Page background behind the post list */
@@ -61,4 +64,8 @@
   .home-info {
     padding: calc(var(--gap) * 2);
   }
+}
+
+.home-info .entry-content {
+  color: var(--home-card-text);
 }
