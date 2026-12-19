@@ -2,6 +2,7 @@
 title: Figma
 date: 2020-05-17T20:23:00Z
 description: Me, illustrating
+summary: "I've been playing with Figma today."
 ---
 
 [Figure based illustrations](#figure-illustrations)
