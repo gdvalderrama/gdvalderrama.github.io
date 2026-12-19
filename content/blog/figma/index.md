@@ -9,7 +9,7 @@ summary: "I've been playing with Figma today."
 
 [Social headers](#social-headers)
 
-I've been playing with [Figma](https://figma.com) today.
+I've been playing with [Figma](https://www.figma.com/) today.
 
 ## Figure illustrations
 
