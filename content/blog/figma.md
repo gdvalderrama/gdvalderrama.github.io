@@ -83,7 +83,7 @@ These were done from scratch using basic figures.
 
 ## social headers
 
-I also used a mash of vectors from [unDraw](/blog/2020/05/un-draw) to create a Twitter and a LinkedIn header.
+I also used a mash of vectors from [unDraw](/blog/undraw/) to create a Twitter and a LinkedIn header.
 
 <svg width="750" height="250" viewBox="0 0 1500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0)">
