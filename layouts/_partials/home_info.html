@@ -1,4 +1,5 @@
-{{- /* Copy of the PaperMod partial, with an optional image next to the text */ -}}
+{{- /* Copy of the PaperMod partial, with an optional image next to the text.
+   ImageDark, if set, replaces Image in dark mode. */ -}}
 {{- with site.Params.homeInfoParams }}
 <article class="first-entry home-info">
     <div class="home-info-body">
@@ -15,7 +16,10 @@
             </footer>
         </div>
         {{- with .Image }}
-        <img class="home-info-image" src="{{ . | relURL }}" alt="" width="1131" height="813">
+        <img class="home-info-image{{ with site.Params.homeInfoParams.ImageDark }} home-info-image-light{{ end }}" src="{{ . | relURL }}" alt="" width="1131" height="813">
+        {{- end }}
+        {{- with .ImageDark }}
+        <img class="home-info-image home-info-image-dark" src="{{ . | relURL }}" alt="" width="1131" height="813">
         {{- end }}
     </div>
 </article>
