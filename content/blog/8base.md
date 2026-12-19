@@ -2,6 +2,7 @@
 title: 8Base
 date: 2020-05-02T20:25:00Z
 description: Data and queries.
+summary: "I ran across 8base today. It's basically a platform where you can design a database and get an automatically generated GraphQL API for it."
 ---
 ## Intro
 
