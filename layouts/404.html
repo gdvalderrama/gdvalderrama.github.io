@@ -1,0 +1,10 @@
+{{- /* PaperMod's 404 page shows only "404". This adds a heading and links back. */ -}}
+{{- define "main" }}
+<header class="page-header">
+    <h1>Page not found</h1>
+</header>
+<div class="post-content md-content">
+    <p>There is nothing at this address.</p>
+    <p><a href="{{ "" | relURL }}">Go to the home page</a> or <a href="{{ "blog/" | relURL }}">see all posts</a>.</p>
+</div>
+{{- end }}{{/* end main */ -}}

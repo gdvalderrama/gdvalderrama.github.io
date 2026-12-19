@@ -1,0 +1,29 @@
+name: Hugo version
+
+# Fails when a newer Hugo release exists than the one in .hugo-version.
+# GitHub emails a failed scheduled run, which is the reminder to update.
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Compare with the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pinned="$(tr -d '[:space:]' < .hugo-version)"
+          latest="$(gh release view --repo gohugoio/hugo --json tagName --jq '.tagName | ltrimstr("v")')"
+          echo "Pinned: ${pinned}, latest: ${latest}"
+          if [ "${pinned}" != "${latest}" ]; then
+            echo "::error::Hugo ${latest} is out. Update .hugo-version from ${pinned}."
+            exit 1
+          fi

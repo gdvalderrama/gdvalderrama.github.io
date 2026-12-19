@@ -6,14 +6,26 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [markup.goldmark.renderer]
-  # figma.md has inline SVG
+  # homeInfoParams.Content has an HTML link that opens in a new tab
   unsafe = true
+
+# The search page reads index.json
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 [menus]
   [[menus.main]]
     name = "Blog"
     pageRef = "/blog"
     weight = 10
+  [[menus.main]]
+    name = "Archive"
+    pageRef = "/archives"
+    weight = 20
+  [[menus.main]]
+    name = "Search"
+    pageRef = "/search"
+    weight = 30
 
 [params]
   description = "Personal site of Guiomar Valderrama"
@@ -24,6 +36,8 @@ disableKinds = ["taxonomy", "term"]
   ShowReadingTime = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = false
+  # Share image for Open Graph and Twitter cards when a page has none
+  images = ["og-image.png"]
 
   [params.assets]
     favicon = "/favicon.png"
@@ -36,6 +50,7 @@ Personal site of Guiomar Valderrama.
 Just a small site, built with <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a>.
 """
     Image = "/welcome.svg"
+    ImageDark = "/welcome-dark.svg"
 
   [[params.socialIcons]]
     name = "github"
