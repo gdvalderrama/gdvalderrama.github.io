@@ -11,8 +11,8 @@ It's basically a platform where you can design a database and get an automatical
 
 It's very very cool, and takes care of a lot of things for you (e.g: [login](https://docs.8base.com/docs/8base-console/authentication/)).
 
-The free account is somewhat limeted though, which makes sense.
+The free account is somewhat limited though, which makes sense.
 
-I played around with it, creating some models and instances, and was pleasently surprised.
+I played around with it, creating some models and instances, and was pleasantly surprised.
 
 I also used a [boilerplate VueJS app](https://github.com/8base/vue-8base-starter-app) to test it.

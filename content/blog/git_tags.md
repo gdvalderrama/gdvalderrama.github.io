@@ -33,7 +33,7 @@ Inside the releases tab, we have the option to create a new release based off a 
 
 It's always nice to have a structured and organized project, clearly indicating new versions.
 But! The most interesting use I've found for personal or small projects is combining releases with GitHub actions.
-We can choose to trigger a GitHub deploy action only when a new releases is created:
+We can choose to trigger a GitHub deploy action only when a new release is created:
 
 ```yaml
 on:

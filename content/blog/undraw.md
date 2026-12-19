@@ -6,7 +6,7 @@ description: Instant illustrations.
 
 I discovered [unDraw](https://undraw.co/) today.
 
-It's an awesome proyect with tons of free SVGs.
+It's an awesome project with tons of free SVGs.
 
 It even lets you select a color to instantly customize them, it's a nice detail to make them easier
 to use.
