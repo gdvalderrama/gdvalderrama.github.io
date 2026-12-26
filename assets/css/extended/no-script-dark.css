@@ -1,0 +1,27 @@
+/* Without JavaScript, PaperMod leaves data-theme="auto" and switches to dark
+   colors with a <noscript> style. These rules repeat the site's own
+   [data-theme="dark"] rules for that case. Change both together. */
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    --accent: #a8a3ff;
+    --accent-soft: rgb(46, 44, 70);
+    --home-card: rgb(46, 44, 70);
+    --home-card-text: var(--secondary);
+  }
+
+  [data-theme="auto"] .list {
+    background: var(--theme);
+  }
+
+  [data-theme="auto"] .paginav .title {
+    color: rgb(170, 171, 172);
+  }
+
+  [data-theme="auto"] .home-info-image-light {
+    display: none;
+  }
+
+  [data-theme="auto"] .home-info-image-dark {
+    display: block;
+  }
+}
