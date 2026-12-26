@@ -69,3 +69,15 @@
 .home-info .entry-content {
   color: var(--home-card-text);
 }
+
+/* PaperMod lifts post cards on hover and only turns that off for :active */
+@media (prefers-reduced-motion: reduce) {
+  .post-entry {
+    transition: border-color 0.2s;
+  }
+
+  .post-entry:hover,
+  .post-entry:focus-within {
+    transform: none;
+  }
+}
