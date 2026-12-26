@@ -24,6 +24,12 @@
   background: var(--theme);
 }
 
+/* The theme's --secondary only reaches 4.25:1 on the dark --code-bg of the
+   previous and next post links */
+[data-theme="dark"] .paginav .title {
+  color: rgb(170, 171, 172);
+}
+
 /* Site title, home heading, links */
 .logo a,
 .first-entry .entry-header h1,
