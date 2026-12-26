@@ -1,10 +1,10 @@
 ---
-title: GitHub pages and Jekyll
+title: GitHub Pages and Jekyll
 date: 2019-02-23T16:35:00Z
-description: Setup this site.
+description: Set up this site.
 ---
 
-I found out Jekyll could be used for static github pages.
+I found out Jekyll could be used for static GitHub Pages.
 
 I then proceeded to forget all about it.
 

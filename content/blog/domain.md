@@ -1,7 +1,7 @@
 ---
 title: Domain
 date: 2018-07-11T12:10:00Z
-description: Register and setup.
+description: Register and set up.
 ---
 
 I bought this domain!
