@@ -1,0 +1,11 @@
+/* PaperMod draws the search field border with --tertiary and leaves the
+   placeholder at the browser default. Both were under the WCAG minimums
+   (3:1 for the border, 4.5:1 for the text) in light and dark mode. */
+#searchInput {
+  border-color: var(--secondary);
+}
+
+#searchInput::placeholder {
+  color: var(--secondary);
+  opacity: 1;
+}
