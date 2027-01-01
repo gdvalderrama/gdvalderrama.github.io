@@ -2,6 +2,11 @@ name: Check
 
 on:
   pull_request:
+  # Also on master, so a direct push gets the link check and markdownlint.
+  # The deploy does not wait for it: an outside site that is down should
+  # not block a deploy.
+  push:
+    branches: [master]
 
 permissions:
   contents: read
@@ -9,6 +14,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -36,6 +42,7 @@ jobs:
 
   markdownlint:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
