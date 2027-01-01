@@ -52,15 +52,21 @@ Just a small site, built with <a href="https://gohugo.io/" target="_blank" rel="
     Image = "/welcome.svg"
     ImageDark = "/welcome-dark.svg"
 
+  # title is the link name for screen readers and the tooltip. Without it,
+  # PaperMod shows the name in title case, such as "Github".
   [[params.socialIcons]]
     name = "github"
+    title = "GitHub"
     url = "https://github.com/gdvalderrama"
   [[params.socialIcons]]
     name = "linkedin"
+    title = "LinkedIn"
     url = "https://www.linkedin.com/in/guiomarvalderrama/"
   [[params.socialIcons]]
     name = "medium"
+    title = "Medium"
     url = "https://medium.com/@gdvalderrama"
   [[params.socialIcons]]
     name = "stackoverflow"
+    title = "Stack Overflow"
     url = "https://stackoverflow.com/users/3325322/gdvalderrama"
