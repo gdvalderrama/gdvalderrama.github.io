@@ -2,6 +2,8 @@
 title: unDraw
 date: 2020-05-09T19:45:00Z
 description: Instant illustrations.
+# The old VitePress address of this post
+aliases: [/blog/undraw.html]
 ---
 
 I discovered [unDraw](https://undraw.co/) today.

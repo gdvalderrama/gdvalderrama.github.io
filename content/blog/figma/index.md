@@ -3,6 +3,8 @@ title: Figma
 date: 2020-05-17T20:23:00Z
 description: Me, illustrating
 summary: "I've been playing with Figma today."
+# The old VitePress address of this post
+aliases: [/blog/figma.html]
 ---
 
 [Figure based illustrations](#figure-illustrations)
