@@ -3,6 +3,8 @@ title: Making a blog
 date: 2021-12-07T13:20:00Z
 description: We're making a blog with Gridsome! Looking at how to use local files as a data source.
 summary: "This is really just a test, there are plenty of good resources on how to create a blog using Gridsome."
+# The old VitePress address of this post
+aliases: [/blog/gridsome_blog.html]
 ---
 
 ## Intro

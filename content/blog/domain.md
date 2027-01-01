@@ -2,6 +2,8 @@
 title: Domain
 date: 2018-07-11T12:10:00Z
 description: Register and set up.
+# The old VitePress address of this post
+aliases: [/blog/domain.html]
 ---
 
 I bought this domain!

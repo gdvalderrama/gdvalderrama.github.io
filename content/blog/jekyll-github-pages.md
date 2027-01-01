@@ -2,6 +2,8 @@
 title: GitHub Pages and Jekyll
 date: 2019-02-23T16:35:00Z
 description: Set up this site.
+# The old VitePress address of this post
+aliases: [/blog/jekyll-github-pages.html]
 ---
 
 I found out Jekyll could be used for static GitHub Pages.
