@@ -1,0 +1,7 @@
+.search-status {
+  color: var(--secondary);
+}
+
+.search-status:empty {
+  display: none;
+}
