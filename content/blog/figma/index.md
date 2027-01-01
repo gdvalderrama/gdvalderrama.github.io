@@ -5,9 +5,8 @@ description: Me, illustrating
 summary: "I've been playing with Figma today."
 ---
 
-[Figure based illustrations](#figure-illustrations)
-
-[Social headers](#social-headers)
+- [Figure illustrations](#figure-illustrations)
+- [Social headers](#social-headers)
 
 I've been playing with [Figma](https://www.figma.com/) today.
 
